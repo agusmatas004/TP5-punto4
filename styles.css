@@ -1,0 +1,79 @@
+:root {
+  --fondo: #031014;
+  --texto-claro: #f7f7f7;
+  --texto-secundario: #9dc6d6;
+  --acento: #60c4ff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at top, #0f3f5c 0%, #031014 70%);
+  color: var(--texto-claro);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.pantalla {
+  width: min(90vw, 520px);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 20px;
+  padding: 30px 28px;
+  box-shadow: 0 22px 80px rgba(0, 0, 0, 0.3);
+}
+
+.fecha {
+  font-size: 1rem;
+  color: var(--texto-secundario);
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.reloj {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: 16px;
+}
+
+.hora {
+  font-size: clamp(3rem, 8vw, 5.5rem);
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.periodo-segundos {
+  display: grid;
+  gap: 14px;
+  text-align: center;
+}
+
+.periodo {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--acento);
+}
+
+.segundos {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--texto-claro);
+}
+
+@media (max-width: 420px) {
+  .reloj {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .periodo-segundos {
+    gap: 10px;
+  }
+}
